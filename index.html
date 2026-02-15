@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahila — Product &amp; Design Lead</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Ahila</a>
+      <div class="nav-links">
+        <a href="#case-study">Case Study</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Case Study -->
+  <section class="case-study" id="case-study">
+    <div class="container">
+
+      <p class="section-label">Featured Case Study</p>
+      <h2 class="section-title">When to Scale vs When to Fix: Lessons from Building Deliver2Me</h2>
+      <div class="cs-hero-image">
+        <img src="images/deliver2me-hero.png" alt="Illustration of the Deliver2Me experience — a user ordering from their car at a fuel station while crew delivers items">
+      </div>
+      <p class="section-intro">
+        Deliver2Me lets users order convenience items from the Setel app and have them delivered to their car at PETRONAS fuel stations — in under 3 minutes. Here's how we took it from concept to scale across 100+ stations.
+      </p>
+
+      <!-- The Challenge -->
+      <div class="cs-block">
+        <h3 class="cs-heading">The Challenge</h3>
+        <p>
+          Users frequently left their vehicles during fueling to buy items from station convenience stores — adding 8&ndash;12 minutes to a quick stop. We saw the opportunity to collapse the "browse &rarr; order &rarr; receive" cycle into the existing fueling journey, creating a new category: <strong>zero-wait convenience</strong>.
+        </p>
+        <p>Three hard constraints shaped everything:</p>
+        <div class="constraint-grid">
+          <div class="constraint-card">
+            <span class="constraint-number">01</span>
+            <h4>3-Minute Window</h4>
+            <p>Fueling duration dictated everything. Unlike typical delivery (25&ndash;45 min tolerance), we had zero buffer.</p>
+          </div>
+          <div class="constraint-card">
+            <span class="constraint-number">02</span>
+            <h4>Untrained Merchants</h4>
+            <p>Station staff were fuel attendants, not e-commerce operators. Any solution requiring &gt;10 min of training would fail at scale.</p>
+          </div>
+          <div class="constraint-card">
+            <span class="constraint-number">03</span>
+            <h4>Distracted Users</h4>
+            <p>Users were in "get fuel and go" mode. We had one shot at their attention — a 10-second window before they committed to their next action.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 1 -->
+      <div class="cs-block">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 1</span>
+          <h3 class="cs-heading">Test the Atomic Value Proposition</h3>
+        </div>
+        <p>
+          Instead of building technology, we manually simulated the full experience — picking items, billing at the counter, and delivering to users at a pilot station "PitStop" table.
+        </p>
+        <div class="outcome-box outcome-fail">
+          <p class="outcome-label">Result: Failed — But Validated Critical Assumptions</p>
+          <p>
+            The "PitStop table" concept didn't map to user mental models. Showing items after pump selection meant users were already focused on fueling. But orders skewed toward drinks, and users who understood the concept loved the time-saving — validating core demand.
+          </p>
+        </div>
+        <p class="cs-insight"><strong>Key learning:</strong> The idea had merit, but our execution introduced more friction than it removed.</p>
+      </div>
+
+      <!-- Phase 2 -->
+      <div class="cs-block">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 2</span>
+          <h3 class="cs-heading">Redesign for the Attention Window</h3>
+        </div>
+        <p>
+          We redesigned the discovery moment: adding the trusted Mesra brand logo, a "How it Works" explainer, and moving the prompt to <em>before</em> pump selection — the sweet spot when users had arrived but hadn't committed to their next action.
+        </p>
+        <div class="outcome-box outcome-pass">
+          <p class="outcome-label">Result: Meaningful Engagement Increase</p>
+          <p>
+            User feedback shifted from "What is this?" to "Can you add [specific item]?" — crossing the comprehension threshold. We also built a merchant app for station crew, iterating through device selection, training, and notification challenges.
+          </p>
+        </div>
+        <p class="cs-insight"><strong>Key learning:</strong> Timing is about respecting the user's mental context, not just screen placement.</p>
+      </div>
+
+      <!-- Phase 3 -->
+      <div class="cs-block">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 3</span>
+          <h3 class="cs-heading">Rethink the Menu</h3>
+        </div>
+        <p>
+          Engagement improved, but conversion stayed flat. Our merchandising strategy — borrowed from in-store promotions — was wrong for the "consume now" context. Bundle deals and popular in-store items didn't translate to on-the-go purchases.
+        </p>
+        <p>
+          We rebuilt the catalog around "consume now" logic: single-serve snacks, cold drinks, time-of-day curation (coffee AM, energy drinks PM), and removed bulk items entirely.
+        </p>
+        <div class="outcome-box outcome-pass">
+          <p class="outcome-label">Result: Order Volume Grew Substantially</p>
+          <p>
+            We saw repeat purchase behavior — the strongest signal of product-market fit. We shifted our North Star to "% of users who order 2+ times in 30 days."
+          </p>
+        </div>
+        <p class="cs-insight"><strong>Key learning:</strong> Context completely changes buying behavior. "Shopping mode" and "convenience mode" need different catalog strategies.</p>
+      </div>
+
+      <!-- Phase 4 -->
+      <div class="cs-block">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 4</span>
+          <h3 class="cs-heading">Fix the Operations Bottleneck</h3>
+        </div>
+        <div class="cs-image">
+          <img src="images/operations-fix.png" alt="Illustration of station crew using training guides and devices to fulfill orders efficiently">
+        </div>
+        <p>
+          As usage grew, fulfillment times ballooned. The tempting solution was better software and routing optimization. Instead, we went to the stations and watched.
+        </p>
+        <p>
+          The problem was the human workflow: missed notifications, item confusion, unclear pump identification, and priority conflicts. We solved it with low-tech fixes — dedicated devices with loud alerts, pre-printed "quick pick" maps, large pump numbers, and a simple rule: "Deliver2Me always goes first."
+        </p>
+        <div class="outcome-box outcome-pass">
+          <p class="outcome-label">Result: Fulfillment Time Cut in Half</p>
+          <p>
+            More critically, fulfillment <em>consistency</em> improved. Users forgave a 4-minute wait if consistent, but not a random 2&ndash;8 minute range. We also built a 15-minute crew certification program.
+          </p>
+        </div>
+        <p class="cs-insight"><strong>Key learning:</strong> This was an operations product, not just software. The "product" included training, signage, dashboards, and incentive structures.</p>
+      </div>
+
+      <!-- Phase 5 -->
+      <div class="cs-block">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 5</span>
+          <h3 class="cs-heading">Scale with Confidence</h3>
+        </div>
+        <p>
+          We wouldn't scale until three things were validated: sustainable unit economics (even manual), a repeatable merchant playbook, and demonstrated retention. The green light was a <strong>65% repeat purchase rate</strong>.
+        </p>
+        <div class="scale-stats">
+          <div class="stat">
+            <span class="stat-number">6 &rarr; 30</span>
+            <span class="stat-label">stations in months 1&ndash;2</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">30 &rarr; 100+</span>
+            <span class="stat-label">stations in months 3&ndash;6</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">65%</span>
+            <span class="stat-label">repeat purchase rate</span>
+          </div>
+        </div>
+        <p>
+          We automated performance analytics, device tracking, and merchant dashboards — but intentionally kept customer support, menu curation, and merchant onboarding manual. We expanded to a "station marketplace" model with multiple vendors (Dunkin, Tealive) and standalone orders beyond fueling.
+        </p>
+        <p class="cs-insight"><strong>Key learning:</strong> Scale amplifies whatever you've built — a working system or a broken one. Fix first, then scale decisively.</p>
+      </div>
+
+      <!-- Framework -->
+      <div class="cs-block framework-block">
+        <h3 class="cs-heading">The Framework: Fix vs Scale</h3>
+        <div class="framework-grid">
+          <div class="framework-card framework-fix">
+            <h4>Fix First When</h4>
+            <ul>
+              <li>Engagement exists but retention doesn't</li>
+              <li>Operational bottlenecks exist</li>
+              <li>Experience is inconsistent</li>
+            </ul>
+          </div>
+          <div class="framework-card framework-scale">
+            <h4>Scale When</h4>
+            <ul>
+              <li>Bottlenecks are solved or automatable</li>
+              <li>Retention signals habit formation</li>
+              <li>Unit economics work at small scale</li>
+              <li>Experience is predictably good</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Read More -->
+      <div class="cs-block cs-cta">
+        <a href="https://ahilavinotini.medium.com/when-to-scale-vs-when-to-fix-lessons-from-building-deliver2me-99cd8b81ca25" target="_blank" rel="noopener" class="btn">
+          Read the Full Article on Medium &rarr;
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <h2 class="footer-title">Let's connect</h2>
+      <p class="footer-text">
+        I'm always open to conversations about product strategy, design leadership, and building things that matter.
+      </p>
+      <div class="footer-links">
+        <a href="https://ahilavinotini.medium.com" target="_blank" rel="noopener">Medium</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Ahila. Built with care.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
